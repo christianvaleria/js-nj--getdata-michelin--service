@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@google-cloud/storage": "^7.18.0",
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "winston": "^3.19.0",
+    "xml2js": "^0.6.2",
+    "yargs": "^18.0.0"
+  }
+}
